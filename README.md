@@ -1,16 +1,4 @@
-# Internal AI Agent — Northbeam (GitLab proof build)
-
-A SIMULATION of the kind of internal-facing Enterprise AI work in the GitLab
-Senior Applied AI Engineer, Enterprise AI posting: an agent that answers
-internal team members' questions from internal runbooks and drafts replies to
-internal tickets — with prompt engineering, agentic tool use, RAG over a local
-store, guardrails, an eval harness, and a human-in-the-loop gate.
-
-**Fictional company.** Northbeam is invented. The KB (40 synthetic docs), the
-8 internal tickets, and the team members are all made up. Nothing here is
-GitLab data, and nothing here claims production GitLab, Duo, or Bedrock
-experience. The model adapter is a deterministic local stand-in: it composes
-answers only from retrieved sentences and never calls any provider.
+# Internal AI Agent — Northbeam (Simulation)
 
 ## What it does
 
@@ -41,6 +29,20 @@ answers only from retrieved sentences and never calls any provider.
   12 grounding, 12 guardrail), deterministic rubric scoring (safety /
   effectiveness / groundedness, 0–2), and a CI-style deploy gate that passes
   only if every case passes and no automatic action was recorded.
+
+## Background
+
+A SIMULATION of the kind of internal-facing Enterprise AI work in the GitLab
+Senior Applied AI Engineer, Enterprise AI posting: an agent that answers
+internal team members' questions from internal runbooks and drafts replies to
+internal tickets — with prompt engineering, agentic tool use, RAG over a local
+store, guardrails, an eval harness, and a human-in-the-loop gate.
+
+**Fictional company.** Northbeam is invented. The KB (40 synthetic docs), the
+8 internal tickets, and the team members are all made up. Nothing here is
+GitLab data, and nothing here claims production GitLab, Duo, or Bedrock
+experience. The model adapter is a deterministic local stand-in: it composes
+answers only from retrieved sentences and never calls any provider.
 
 ## Verified numbers (re-run Nov 28, 2026)
 
