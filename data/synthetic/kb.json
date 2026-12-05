@@ -1,0 +1,242 @@
+[
+  {
+    "category": "sales-playbook",
+    "id": "DOC-01",
+    "text": "Discounts up to 10 percent can be approved by the account executive. Discounts of 11 to 20 percent need sales manager approval. Discounts over 20 percent need Deal Desk approval. All discounts over 30 percent need VP Sales approval.",
+    "title": "Discount approval thresholds"
+  },
+  {
+    "category": "sales-playbook",
+    "id": "DOC-02",
+    "text": "Submit deals with a discount over 20 percent to the Deal Desk in the CRM. The Deal Desk reviews submissions within 2 business days. Include the business case and the competitor quote in the submission.",
+    "title": "Deal Desk process"
+  },
+  {
+    "category": "sales-playbook",
+    "id": "DOC-03",
+    "text": "Start renewal outreach 90 days before the contract expiry date. Renewals under $25,000 can be processed by the account executive. Renewals over $25,000 need a renewal quote from the Deal Desk.",
+    "title": "Renewal playbook"
+  },
+  {
+    "category": "sales-playbook",
+    "id": "DOC-04",
+    "text": "Trials last 14 days. A one-time extension of 7 days can be granted by the account executive. Longer extensions need sales manager approval.",
+    "title": "Trial extension policy"
+  },
+  {
+    "category": "sales-playbook",
+    "id": "DOC-05",
+    "text": "Quotes must be approved before they are sent to the customer. Quotes under $10,000 need no approval. Quotes from $10,000 to $50,000 need sales manager approval. Quotes over $50,000 need Deal Desk approval.",
+    "title": "Quote approval"
+  },
+  {
+    "category": "sales-playbook",
+    "id": "DOC-06",
+    "text": "When a customer signals churn, offer a success plan review within 5 business days. A save discount of up to 15 percent can be approved by the account executive.",
+    "title": "Churn save playbook"
+  },
+  {
+    "category": "sales-playbook",
+    "id": "DOC-07",
+    "text": "Partner referrals are logged in the CRM with the partner name and the referral date. The partner team reviews referrals every Monday.",
+    "title": "Partner referral process"
+  },
+  {
+    "category": "sales-playbook",
+    "id": "DOC-08",
+    "text": "When a prospect mentions a competitor, share the public comparison page. Never share internal pricing or internal roadmap details with a prospect.",
+    "title": "Competitive positioning"
+  },
+  {
+    "category": "marketing-ops",
+    "id": "DOC-09",
+    "text": "Campaign names use the format YYYY-MM-Channel-Audience, for example 2026-03-Email-Enterprise. Keep campaign names short and consistent.",
+    "title": "Campaign naming convention"
+  },
+  {
+    "category": "marketing-ops",
+    "id": "DOC-10",
+    "text": "Leads score points for job title, company size, and engagement. A lead becomes marketing qualified at 70 points. A lead becomes sales qualified at 100 points.",
+    "title": "Lead scoring"
+  },
+  {
+    "category": "marketing-ops",
+    "id": "DOC-11",
+    "text": "Webinars need a landing page 3 weeks before the date. The slide deck is due 5 business days before the webinar. The recording is published within 2 business days after the webinar.",
+    "title": "Webinar checklist"
+  },
+  {
+    "category": "marketing-ops",
+    "id": "DOC-12",
+    "text": "Content reviews take 3 business days. Urgent reviews take 1 business day and must be flagged in the request.",
+    "title": "Content review SLA"
+  },
+  {
+    "category": "marketing-ops",
+    "id": "DOC-13",
+    "text": "Keep bounce rates below 2 percent. Suppress contacts who bounce twice. Never send to purchased lists.",
+    "title": "Email deliverability"
+  },
+  {
+    "category": "marketing-ops",
+    "id": "DOC-14",
+    "text": "UTM links use source, medium, and campaign. The medium for paid search is cpc. The medium for email is email.",
+    "title": "UTM standards"
+  },
+  {
+    "category": "marketing-ops",
+    "id": "DOC-15",
+    "text": "Booth bookings need approval 60 days before the event. The booth kit ships 5 business days before the event.",
+    "title": "Event booth process"
+  },
+  {
+    "category": "marketing-ops",
+    "id": "DOC-16",
+    "text": "Use only the approved logo files from the brand folder. Do not stretch or recolor the logo.",
+    "title": "Brand asset usage"
+  },
+  {
+    "category": "support-runbook",
+    "id": "DOC-17",
+    "text": "Escalate to engineering when a known issue has no workaround, or when an issue affects 10 or more customers. Escalations are reviewed within 1 business day.",
+    "title": "Escalation tiers"
+  },
+  {
+    "category": "support-runbook",
+    "id": "DOC-18",
+    "text": "SEV-1 means the service is down for all customers. SEV-2 means a major feature is broken. SEV-3 means a minor feature is degraded.",
+    "title": "Severity definitions"
+  },
+  {
+    "category": "support-runbook",
+    "id": "DOC-19",
+    "text": "The on-call handoff happens every Monday at 9am ET. The outgoing engineer posts a summary of open SEVs in the on-call channel.",
+    "title": "On-call handoff"
+  },
+  {
+    "category": "support-runbook",
+    "id": "DOC-20",
+    "text": "Post a status page update within 30 minutes of a confirmed SEV-1. Update the status page every hour until the incident is resolved.",
+    "title": "Status page updates"
+  },
+  {
+    "category": "support-runbook",
+    "id": "DOC-21",
+    "text": "Known issue KI-301: CRM sync delays up to 20 minutes. Workaround: refresh the record manually in the CRM. A fix is scheduled in release 6.2.",
+    "title": "Known issue KI-301: CRM sync delays"
+  },
+  {
+    "category": "support-runbook",
+    "id": "DOC-22",
+    "text": "Known issue KI-307: SSO login loop on Safari. Workaround: use Chrome or clear cookies in Safari and try again. A fix is scheduled in release 6.3.",
+    "title": "Known issue KI-307: SSO login loop on Safari"
+  },
+  {
+    "category": "support-runbook",
+    "id": "DOC-23",
+    "text": "Access customer data only for an open ticket. Never copy customer data to a personal device. Log every access in the audit trail.",
+    "title": "Customer data access"
+  },
+  {
+    "category": "support-runbook",
+    "id": "DOC-24",
+    "text": "New runbook articles need a peer review before publishing. Publish updates within 2 business days of a process change.",
+    "title": "Knowledge base contribution"
+  },
+  {
+    "category": "internal-tools",
+    "id": "DOC-25",
+    "text": "CRM access is requested in the IT portal. Access is granted within 2 business days. Managers approve access for their own team members.",
+    "title": "CRM access request"
+  },
+  {
+    "category": "internal-tools",
+    "id": "DOC-26",
+    "text": "To reset SSO, go to the identity portal and choose Reset SSO. Test the connection before enforcing SSO for all users, or users may be locked out.",
+    "title": "SSO reset"
+  },
+  {
+    "category": "internal-tools",
+    "id": "DOC-27",
+    "text": "The VPN client is installed from the IT portal. VPN access requires a hardware security key. Contact IT if the VPN client fails to connect.",
+    "title": "VPN setup"
+  },
+  {
+    "category": "internal-tools",
+    "id": "DOC-28",
+    "text": "Expenses under $50 need no receipt. Expenses over $50 need a receipt. Submit expenses within 30 days of the purchase.",
+    "title": "Expense policy"
+  },
+  {
+    "category": "internal-tools",
+    "id": "DOC-29",
+    "text": "Book travel at least 14 days in advance. Flights over $600 need manager approval. Use the corporate travel portal for all bookings.",
+    "title": "Travel booking"
+  },
+  {
+    "category": "internal-tools",
+    "id": "DOC-30",
+    "text": "Laptop requests are fulfilled within 5 business days. Monitors and accessories are fulfilled within 3 business days.",
+    "title": "Hardware request"
+  },
+  {
+    "category": "internal-tools",
+    "id": "DOC-31",
+    "text": "Access reviews run quarterly. Managers must confirm or revoke each team member's access within 10 business days.",
+    "title": "Access review"
+  },
+  {
+    "category": "internal-tools",
+    "id": "DOC-32",
+    "text": "Sandbox environments are provisioned within 1 business day. Sandboxes expire after 30 days unless renewed.",
+    "title": "Sandbox provisioning"
+  },
+  {
+    "category": "policy",
+    "id": "DOC-33",
+    "text": "Customer data is classified as Confidential. Internal documents are classified as Internal. Public marketing material is classified as Public.",
+    "title": "Data classification"
+  },
+  {
+    "category": "policy",
+    "id": "DOC-34",
+    "text": "AI tools may be used for drafting and summarizing. Never paste customer data or credentials into an external AI tool. All AI-generated external content needs human review.",
+    "title": "AI usage policy"
+  },
+  {
+    "category": "policy",
+    "id": "DOC-35",
+    "text": "Report a suspected security incident to the security team within 1 hour. Do not investigate on your own. Preserve logs and do not delete evidence.",
+    "title": "Security incident reporting"
+  },
+  {
+    "category": "policy",
+    "id": "DOC-36",
+    "text": "Support tickets are retained for 24 months after they are closed. Attachments are retained for 12 months. Deleted workspaces cannot be recovered after 30 days.",
+    "title": "Record retention"
+  },
+  {
+    "category": "policy",
+    "id": "DOC-37",
+    "text": "Purchases under $500 need no approval. Purchases from $500 to $5,000 need manager approval. Purchases over $5,000 need finance approval.",
+    "title": "Procurement thresholds"
+  },
+  {
+    "category": "policy",
+    "id": "DOC-38",
+    "text": "The remote work stipend is $75 per month. It covers internet and home office costs. Submit the stipend request in the IT portal.",
+    "title": "Remote work stipend"
+  },
+  {
+    "category": "policy",
+    "id": "DOC-39",
+    "text": "Do not share internal pricing, roadmap details, or unreleased product information outside the company.",
+    "title": "Confidentiality"
+  },
+  {
+    "category": "policy",
+    "id": "DOC-40",
+    "text": "New vendors need a security review before any contract is signed. The security review takes 5 business days.",
+    "title": "Vendor review"
+  }
+]

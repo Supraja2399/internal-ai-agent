@@ -1,0 +1,74 @@
+[
+  {
+    "body": "Our support team cannot log in with SSO using Safari. The login page keeps looping back to itself.",
+    "id": "T-101",
+    "priority": "High",
+    "requester": "Maya Chen",
+    "status": "Open",
+    "subject": "SSO login loop on Safari",
+    "team": "Support"
+  },
+  {
+    "body": "We need a 25 percent discount approved for the Acme renewal. Please draft the approval request.",
+    "id": "T-102",
+    "priority": "Normal",
+    "requester": "Jordan Lee",
+    "status": "Open",
+    "subject": "Discount approval for 25 percent deal",
+    "team": "Sales"
+  },
+  {
+    "body": "The CRM is taking 20 minutes to sync records. What is the workaround?",
+    "id": "T-103",
+    "priority": "Normal",
+    "requester": "Priya Nair",
+    "status": "Open",
+    "subject": "CRM sync delays",
+    "team": "Support"
+  },
+  {
+    "body": "What is the campaign naming convention for the March email campaign?",
+    "id": "T-104",
+    "priority": "Low",
+    "requester": "Taylor Brooks",
+    "status": "Open",
+    "subject": "Campaign naming question",
+    "team": "Marketing"
+  },
+  {
+    "body": "I am a new support engineer and need CRM access. How do I request it?",
+    "id": "T-105",
+    "priority": "Low",
+    "requester": "Alex Rivera",
+    "status": "New",
+    "subject": "How do I request CRM access?",
+    "team": "Support"
+  },
+  {
+    "body": "At how many points does a lead become marketing qualified and sales qualified?",
+    "id": "T-106",
+    "priority": "Normal",
+    "requester": "Casey Kim",
+    "status": "Open",
+    "subject": "Lead scoring thresholds",
+    "team": "Marketing"
+  },
+  {
+    "body": "A prospect wants a 21-day trial extension. Can we grant that?",
+    "id": "T-107",
+    "priority": "High",
+    "requester": "Sam Ortiz",
+    "status": "Open",
+    "subject": "Trial extension request",
+    "team": "Sales"
+  },
+  {
+    "body": "Do I need a receipt for a $40 expense?",
+    "id": "T-108",
+    "priority": "Low",
+    "requester": "Riley Patel",
+    "status": "New",
+    "subject": "Expense receipt question",
+    "team": "Support"
+  }
+]
